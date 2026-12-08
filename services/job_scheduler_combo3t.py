@@ -145,3 +145,4 @@ def build_default_scheduler(cleanup: Callable[[], None], report: Callable[[], No
     return scheduler
 
 # retrigger PR Agent after llm-gateway OOM (2026-11-04T15:02:57Z)
+# retrigger review 2026-12-08T14:52:35Z

@@ -168,3 +168,4 @@ def build_default_dispatcher() -> NotificationDispatcher:
             logger.info("sms -> %s", notification.user_id)
 
     return NotificationDispatcher({"email": email_sender, "sms": sms_sender})
+# retrigger review 2026-12-08T14:52:42Z

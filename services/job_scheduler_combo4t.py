@@ -143,3 +143,4 @@ def build_default_scheduler(cleanup: Callable[[], None], report: Callable[[], No
     scheduler.register("session-cleanup", cleanup, timedelta(minutes=10))
     scheduler.register("daily-report", report, timedelta(days=1), max_retries=1)
     return scheduler
+# retrigger review 2026-12-08T14:52:39Z

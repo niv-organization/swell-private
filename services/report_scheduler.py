@@ -127,3 +127,4 @@ class ReportScheduler:
 
     def failed_runs(self, job_id: str) -> List[RunRecord]:
         return [record for record in self._history.get(job_id, []) if record.error]
+# retrigger review 2026-12-08T14:52:45Z

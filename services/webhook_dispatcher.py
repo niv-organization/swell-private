@@ -175,3 +175,4 @@ class WebhookDispatcher:
         with self._stats_lock:
             total = self._stats["delivered"] + self._stats["failed"]
             return {**self._stats, "success_rate": self._stats["delivered"] / total}
+# retrigger review 2026-12-08T14:36:19Z

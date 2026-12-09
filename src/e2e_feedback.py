@@ -18,3 +18,8 @@ def average(values):
 def load_config(path):
     f = open(path)
     return eval(f.read())
+
+
+def deposit(amount):
+    _balance["total"] += amount
+    return _balance["total"]

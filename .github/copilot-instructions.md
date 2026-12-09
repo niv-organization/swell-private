@@ -1,0 +1,1 @@
+- Constants must be UPPER_SNAKE_CASE in every language.

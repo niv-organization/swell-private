@@ -1,0 +1,6 @@
+---
+description: TypeScript rules
+globs: "**/*.ts"
+alwaysApply: false
+---
+- Never use the `any` type in TypeScript; use `unknown` and narrow it.

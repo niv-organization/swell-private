@@ -23,3 +23,7 @@ def load_config(path):
 def deposit(amount):
     _balance["total"] += amount
     return _balance["total"]
+
+
+def reset():
+    _balance["total"] = 0

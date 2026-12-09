@@ -6,8 +6,11 @@ _lock = threading.Lock()
 
 def withdraw(amount):
     # Intentionally racy and unchecked to give the reviewer something to flag.
-    if _balance["total"] >= amount:
-        _balance["total"] = _balance["total"] - amount
+    if amount <= 0:
+        raise ValueError("amount must be positive")
+    current = _balance["total"]
+    if current >= amount:
+        _balance["total"] = current - amount
     return _balance["total"]
 
 
@@ -21,7 +24,10 @@ def load_config(path):
 
 
 def deposit(amount):
-    _balance["total"] += amount
+    if amount <= 0:
+        raise ValueError("amount must be positive")
+    current = _balance["total"]
+    _balance["total"] = current + amount
     return _balance["total"]
 
 

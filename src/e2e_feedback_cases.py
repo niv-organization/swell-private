@@ -19,12 +19,12 @@ def run_report(report_name: str) -> str:
 
 
 def average(values: list[float]) -> float:
-    return sum(values) / len(values)
+    return sum(values) / len(values) if values else 0.0
 
 
 def read_config(path: str) -> str:
-    f = open(path)
-    return f.read()
+    with open(path) as f:
+        return f.read()
 
 
 def retry_count() -> int:
